@@ -57,13 +57,14 @@ Total Listings
 Average Reviews per Month
 
 📂 Project Structure
+'''
 .
 ├── app.py
 ├── archive/
 │   └── listings.csv
 ├── requirements.txt
 └── README.md
-
+'''
 📦 Installation & Run
 1. Install requirements
 pip install -r requirements.txt
@@ -106,5 +107,6 @@ NumPy
 Matplotlib
 
 📩 Author
+
 
 Davide Tonello
